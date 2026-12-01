@@ -4,9 +4,9 @@
 
 # SoundTouch
 
-**Un lecteur de musique pour Windows, au style « verre dépoli ».**<br>
-Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écran,<br>
-les paroles en direct et un bureau qui prend les couleurs de ce que tu écoutes.
+**Un lecteur de musique pour Windows, au style « verre dépoli ».**
+
+Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écran, les paroles en direct et un bureau qui prend les couleurs de ce que tu écoutes.
 
 [![Dernière version](https://img.shields.io/github/v/release/Kreakly/soundtouch?label=version&color=8b5cf6)](https://github.com/Kreakly/soundtouch/releases/latest)
 [![Windows 10 et 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](#ce-quil-faut)
