@@ -13,6 +13,10 @@ Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écr
 
 ### [⬇️ Télécharger](https://github.com/Kreakly/soundtouch/releases/latest/download/SoundTouch.zip)
 
+<br>
+
+<img src="assets/screenshot.png" width="340" alt="Le lecteur SoundTouch">
+
 </div>
 
 ---
