@@ -2,20 +2,20 @@
 
 <img src="assets/icon.png" width="112" alt="">
 
-# SoundTouch
+# Sillon
 
-**Un lecteur de musique pour Windows, au style « verre dépoli ».**
+**Un lecteur de musique pour Windows, au style « verre dépoli ».**<br><sub>Anciennement « SoundTouch »</sub>
 
 Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écran, les paroles en direct et un bureau qui prend les couleurs de ce que tu écoutes.
 
-[![Dernière version](https://img.shields.io/github/v/release/Kreakly/soundtouch?label=version&color=8b5cf6)](https://github.com/Kreakly/soundtouch/releases/latest)
+[![Dernière version](https://img.shields.io/github/v/release/Kreakly/sillon?label=version&color=8b5cf6)](https://github.com/Kreakly/sillon/releases/latest)
 [![Windows 10 et 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](#ce-quil-faut)
 
-### [⬇️ Télécharger](https://github.com/Kreakly/soundtouch/releases/latest/download/SoundTouch.zip)
+### [⬇️ Télécharger](https://github.com/Kreakly/sillon/releases/latest/download/Sillon.zip)
 
 <br>
 
-<img src="assets/screenshot.png" width="340" alt="Le lecteur SoundTouch">
+<img src="assets/screenshot.png" width="340" alt="Le lecteur Sillon">
 
 </div>
 
@@ -52,12 +52,12 @@ Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écr
 
 ## Installation
 
-1. [Télécharge le zip](https://github.com/Kreakly/soundtouch/releases/latest/download/SoundTouch.zip), dézippe-le où tu veux et lance `SoundTouch.exe`.
+1. [Télécharge le zip](https://github.com/Kreakly/sillon/releases/latest/download/Sillon.zip), dézippe-le où tu veux et lance `Sillon.exe`.
 2. Si Windows affiche « Windows a protégé votre ordinateur » (l'appli n'est pas signée) :
    **Informations complémentaires** → **Exécuter quand même**.
 3. Panneau **Connexions** → **Se connecter à Spotify**. Pour Discord, rien à faire : garde simplement Discord ouvert.
 
-> Dans la page [Releases](https://github.com/Kreakly/soundtouch/releases), ne prends pas « Source code (zip) » :
+> Dans la page [Releases](https://github.com/Kreakly/sillon/releases), ne prends pas « Source code (zip) » :
 > GitHub l'ajoute tout seul et il ne contient pas l'appli.
 
 ## Mises à jour
