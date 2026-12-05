@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sillon — Confidentialité / Privacy</title>
+  <meta name="theme-color" content="#0d0d0f" />
+  <link rel="icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #0d0d0f; color: #e8e6e3; font: 16px/1.65 Geist, system-ui, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+    a { color: #c9a7ff; }
+    h1 { font: 400 52px/1.05 'Instrument Serif', serif; margin: 0 0 8px; letter-spacing: -.01em; }
+    h2 { font: 400 30px/1.2 'Instrument Serif', serif; margin: 44px 0 10px; }
+    h3 { font-size: 16px; font-weight: 600; margin: 26px 0 6px; }
+    .meta { color: #9a978f; font-size: 14px; }
+    .lang { display: flex; gap: 14px; margin: 18px 0 8px; font-size: 14px; }
+    ul { padding-left: 20px; } li { margin: 4px 0; }
+    .card { background: #16161a; border: 1px solid #26262c; border-radius: 14px; padding: 4px 20px 14px; margin: 18px 0; }
+    hr { border: 0; border-top: 1px solid #26262c; margin: 64px 0 0; }
+    .back { font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Sillon</a>
+  <h1>Confidentialité</h1>
+  <p class="meta">Dernière mise à jour : 5 décembre 2026 · s'applique à Sillon 3.0 et suivantes (Microsoft Store et GitHub)</p>
+  <nav class="lang"><a href="#fr">Français</a><a href="#en">English</a></nav>
+
+  <section id="fr">
+    <div class="card">
+      <h3>En bref</h3>
+      <ul>
+        <li>Sillon n'a <strong>aucun serveur</strong> : tout ce qu'il enregistre reste sur ton PC.</li>
+        <li><strong>Aucune statistique d'usage</strong>, aucune publicité, aucun traceur.</li>
+        <li>Sillon ne contacte que les services listés ci-dessous, et seulement pour la fonction qui en a besoin.</li>
+      </ul>
+    </div>
+
+    <h2>Ce qui reste sur ton PC</h2>
+    <p>Dans le dossier de données de Sillon sur ton compte Windows :</p>
+    <ul>
+      <li>tes réglages (boost, égaliseur, thème, raccourcis…) ;</li>
+      <li>ton historique d'écoute et tes statistiques, tes notes sur les morceaux ;</li>
+      <li>un cache de pochettes et de paroles ;</li>
+      <li>des journaux techniques (erreurs), qui ne contiennent pas tes écoutes ;</li>
+      <li>le jeton de connexion Spotify, <strong>chiffré</strong> pour ton compte Windows (il ne sert à rien copié ailleurs).</li>
+    </ul>
+    <p>Tu peux effacer ton historique à tout moment dans Options › Historique, ou déconnecter Spotify dans Options › Connexions (le jeton est alors supprimé).</p>
+
+    <h2>Les services contactés</h2>
+    <ul>
+      <li><strong>Spotify</strong> (accounts.spotify.com, api.spotify.com) : si tu relies ton compte, pour afficher et piloter la lecture, ta bibliothèque, tes playlists et ton historique récent. La connexion se fait sur la page officielle de Spotify ; Sillon ne voit jamais ton mot de passe. Sans compte relié, Sillon lit ce que joue l'appli Spotify via Windows, sans rien envoyer.</li>
+      <li><strong>LRCLIB</strong> (lrclib.net) : le titre, l'artiste, l'album et la durée du morceau, pour trouver les paroles.</li>
+      <li><strong>iTunes Search</strong> (itunes.apple.com) et <strong>Deezer</strong> (api.deezer.com) : l'artiste et le titre, pour trouver une pochette quand Spotify n'en fournit pas.</li>
+      <li><strong>Serveurs d'images</strong> des pochettes (par exemple ceux de Spotify) : téléchargement des images affichées.</li>
+      <li><strong>TuneIn</strong> (api.tunein.com) : tes recherches de radios, si tu utilises une enceinte Bose SoundTouch.</li>
+      <li><strong>Discord</strong> : seulement si tu actives l'option (désactivée par défaut). Sillon parle à l'appli Discord de ton PC, qui affiche le morceau en cours à tes amis.</li>
+      <li><strong>GitHub</strong> (version GitHub uniquement) : vérification des nouvelles versions. La version Store est mise à jour par le Microsoft Store.</li>
+      <li><strong>Enceintes Bose SoundTouch</strong> : sur ton réseau local uniquement, si tu en as une.</li>
+    </ul>
+    <p>Chacun de ces services applique sa propre politique de confidentialité.</p>
+
+    <h2>Signaler un problème</h2>
+    <p>Le bouton Options › À propos › Signaler un problème prépare un ticket GitHub public (version de Sillon, version de Windows, erreurs récentes, sans tes écoutes ni ton nom d'utilisateur). Il s'ouvre dans ton navigateur : rien n'est envoyé tant que tu ne le valides pas toi-même.</p>
+
+    <h2>Enfants</h2>
+    <p>Sillon ne collecte aucune donnée personnelle, de personne.</p>
+
+    <h2>Contact</h2>
+    <p>Une question : <a href="https://github.com/Kreakly/sillon/issues">github.com/Kreakly/sillon/issues</a>.</p>
+  </section>
+
+  <hr />
+
+  <section id="en" lang="en">
+    <h1>Privacy</h1>
+    <p class="meta">Last updated: December 5, 2026 · applies to Sillon 3.0 and later (Microsoft Store and GitHub)</p>
+    <div class="card">
+      <h3>In short</h3>
+      <ul>
+        <li>Sillon has <strong>no server</strong>: everything it stores stays on your PC.</li>
+        <li><strong>No usage analytics</strong>, no ads, no trackers.</li>
+        <li>Sillon only contacts the services listed below, and only for the feature that needs them.</li>
+      </ul>
+    </div>
+
+    <h2>What stays on your PC</h2>
+    <p>In Sillon's data folder in your Windows account:</p>
+    <ul>
+      <li>your settings (boost, equalizer, theme, shortcuts…);</li>
+      <li>your listening history and stats, your notes on songs;</li>
+      <li>a cache of covers and lyrics;</li>
+      <li>technical logs (errors), which don't contain what you listen to;</li>
+      <li>the Spotify sign-in token, <strong>encrypted</strong> for your Windows account (useless if copied elsewhere).</li>
+    </ul>
+    <p>You can clear your history at any time in Options › History, or disconnect Spotify in Options › Connections (the token is then deleted).</p>
+
+    <h2>Services contacted</h2>
+    <ul>
+      <li><strong>Spotify</strong> (accounts.spotify.com, api.spotify.com): if you link your account, to show and control playback, your library, playlists and recent history. You sign in on Spotify's official page; Sillon never sees your password. Without a linked account, Sillon reads what the Spotify app plays through Windows, without sending anything.</li>
+      <li><strong>LRCLIB</strong> (lrclib.net): the song's title, artist, album and length, to find lyrics.</li>
+      <li><strong>iTunes Search</strong> (itunes.apple.com) and <strong>Deezer</strong> (api.deezer.com): artist and title, to find a cover when Spotify doesn't provide one.</li>
+      <li><strong>Image servers</strong> hosting covers (Spotify's, for example): downloading the images shown.</li>
+      <li><strong>TuneIn</strong> (api.tunein.com): your radio searches, if you use a Bose SoundTouch speaker.</li>
+      <li><strong>Discord</strong>: only if you turn the option on (off by default). Sillon talks to the Discord app on your PC, which shows the current song to your friends.</li>
+      <li><strong>GitHub</strong> (GitHub version only): checking for new versions. The Store version is updated by the Microsoft Store.</li>
+      <li><strong>Bose SoundTouch speakers</strong>: on your local network only, if you have one.</li>
+    </ul>
+    <p>Each of these services applies its own privacy policy.</p>
+
+    <h2>Reporting a problem</h2>
+    <p>Options › About › Report a problem prepares a public GitHub issue (Sillon version, Windows version, recent errors, without your listening or your user name). It opens in your browser: nothing is sent until you submit it yourself.</p>
+
+    <h2>Children</h2>
+    <p>Sillon collects no personal data from anyone.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <a href="https://github.com/Kreakly/sillon/issues">github.com/Kreakly/sillon/issues</a>.</p>
+  </section>
+</main>
+</body>
+</html>
