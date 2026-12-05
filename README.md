@@ -11,7 +11,7 @@ Ta musique Spotify dans une belle fenêtre, une Dynamic Island en haut de l'écr
 [![Dernière version](https://img.shields.io/github/v/release/Kreakly/sillon?label=version&color=8b5cf6)](https://github.com/Kreakly/sillon/releases/latest)
 [![Windows 10 et 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](#ce-quil-faut)
 
-### [⬇️ Télécharger](https://github.com/Kreakly/sillon/releases/latest/download/Sillon.zip)
+### [⬇️ Télécharger](https://github.com/Kreakly/sillon/releases/latest/download/Sillon.zip) · [Le site](https://kreakly.github.io/sillon/)
 
 <br>
 
